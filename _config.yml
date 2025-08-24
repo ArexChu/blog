@@ -6,7 +6,7 @@ email: arexchu@gmail.com
 description: "Arex"
 keyword: "Arex"
 url: "https://arexchu.github.io"              # your host, for absolute URL
-baseurl: ""                             # for example, '/blog' if your blog hosted on 'host/blog'
+baseurl: "/blog"                             # for example, '/blog' if your blog hosted on 'host/blog'
 
 
 
